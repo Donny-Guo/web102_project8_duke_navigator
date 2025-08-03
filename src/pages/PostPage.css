@@ -1,0 +1,59 @@
+.post-section {
+  background-color: lightblue;
+  width: 60%;
+  padding: 20px;
+  margin-top: 10px;
+  border-style: solid;
+  border-color: grey;
+  border-radius: 20px;
+  border-width: 1px;
+}
+
+.post-title {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+
+.post-description {
+  font-size: 1rem;
+  margin-bottom: 14px;
+}
+
+.post-image-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.post-image {
+  width: 70%;
+}
+
+.post-upvote {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.upvote-button {
+  background-color: inherit;
+  padding: 5px 5px;
+  display: flex;
+  justify-content: center;
+  margin-right: 5px;
+}
+
+.upvote-button:hover {
+  border-color: grey;
+}
+
+.upvote-arrow {
+  width: 14px;
+}
+
+.comment-section-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+}

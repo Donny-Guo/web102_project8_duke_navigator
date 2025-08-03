@@ -15,7 +15,7 @@ export default function Header() {
           </Link>
 
           <Link className='header-link'>
-            Create new post
+            Create Post
           </Link>
         </div>
         
