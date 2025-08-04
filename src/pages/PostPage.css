@@ -1,5 +1,5 @@
 .post-section {
-  background-color: lightblue;
+  background-color: white;
   width: 60%;
   padding: 20px;
   margin-top: 10px;
@@ -7,6 +7,9 @@
   border-color: grey;
   border-radius: 20px;
   border-width: 1px;
+}
+
+.post-content-section {
 }
 
 .post-title {
@@ -56,4 +59,43 @@
 .comment-section-title {
   font-size: 1.3rem;
   font-weight: 600;
+}
+
+.add-comment-section {
+  display: flex;
+  flex-direction: column;
+  padding-top: 20px;
+  margin-left: 30px;
+}
+
+.comment-input {
+  background-color: white;
+  border: none;
+  border-bottom: solid 1px grey;
+  color: black;
+  font-size: 1rem;
+}
+
+.comment-buttons-div {
+  margin-top: 10px;
+  display: flex;
+  justify-content: end;
+  column-gap: 14px;
+}
+
+.cancel-button,
+.submit-button {
+  font-size: 0.8rem;
+}
+
+.cancel-button {
+  background-color: rgba(0 ,0, 0, 0.05);
+  color: black;
+  width: 80px;
+  padding-left: 13px;
+}
+
+.submit-button {
+  width: 80px;
+  padding-left: 10px;
 }
