@@ -6,7 +6,6 @@ import arrowFilled from "/upvote-filled.png"
 import editIcon from "/edit.png"
 import deleteIcon from "/delete.png"
 import supabase from "../utils/client"
-import test_img from "../test_data/dental_insurance_screenshot.png"
 
 export default function PostPage() {
   const { id } = useParams();
@@ -15,8 +14,7 @@ export default function PostPage() {
   const [value, setValue] = useState('')
   const [postData, setPostData] = useState({})
   const [commentData, setCommentData] = useState([])
-  // console.log("post data:", postData)
-  // console.log("commentdata:", commentData)
+
   useEffect(() => {
     const fetchPostData = async () => {
       const { data, error } = await supabase
@@ -36,21 +34,11 @@ export default function PostPage() {
     fetchPostData()
     fetchCommentData()
   }, [])
-  const post_example = {
-    "title": "Campus Smiles vs Family Dental - Worth the Switch?",
-    "description": "Is Duke's dental insurance actually worth getting? I saw Campus Smiles is $0 with their plan but I already have dental coverage through my family. Has anyone used the on-campus dental office? Trying to decide before enrollment closes.",
-    "image_url": "",
-    "upvote": 2
-  }
-  const comment_examples = ["Campus Smiles is legit! Super convenient location and they do great work. If you're already covered by family insurance though, you might not need both. Check if your family plan works with any Durham dentists first.",
-    "The convenience factor is HUGE. I can literally walk from class to get a cleaning. Campus Smiles staff is really nice too. Even if you have other coverage, having the on-campus option for emergencies is clutch.",
-    "I kept my family dental and just pay out-of-pocket when needed at Campus Smiles. Their prices aren't bad even without the insurance. Depends on how often you actually go to the dentist - I only go twice a year."
-  ]
 
   const handleUpvote = async () => {
     await supabase
       .from('posts')
-      .update({upvote: postData.upvote + 1})
+      .update({ upvote: postData.upvote + 1 })
       .eq('id', id)
     setIsLiked(true);
     setPostData(prev => ({
@@ -85,16 +73,18 @@ export default function PostPage() {
   }
 
   const deletePost = async () => {
-    await supabase
-      .from('posts')
-      .delete()
-      .eq('id', id)
-    await supabase
-      .from('comments')
-      .delete()
-      .eq('comment_on_id', id)
-    // go back to home page
-    window.location = "/"
+    if (confirm("Are you sure you want to delete this post?")) {
+      await supabase
+        .from('posts')
+        .delete()
+        .eq('id', id)
+      await supabase
+        .from('comments')
+        .delete()
+        .eq('comment_on_id', id)
+      // go back to home page
+      window.location = "/"
+    }
   }
 
   return (
@@ -109,7 +99,10 @@ export default function PostPage() {
         </div>
 
         <div className="post-image-container">
-          <img className="post-image" src={postData.image_url} alt="post image" />
+          {postData.image_url &&
+            <img className="post-image" src={postData.image_url} alt="post image" />
+          }
+          
         </div>
 
         <div className="post-upvote">
@@ -119,23 +112,23 @@ export default function PostPage() {
             </button>
             {postData.upvote}
           </div>
-          
+
           <div>
-            <Link 
+            <Link
               className="edit-button"
               to={`/edit/${id}`}
             >
-              <img src={editIcon} className="edit-icon"/>
+              <img src={editIcon} className="edit-icon" />
             </Link>
 
-            <button 
+            <button
               className="delete-button"
               onClick={deletePost}
             >
-              <img src={deleteIcon} className="delete-icon"/>
+              <img src={deleteIcon} className="delete-icon" />
             </button>
           </div>
-          
+
         </div>
       </div>
 

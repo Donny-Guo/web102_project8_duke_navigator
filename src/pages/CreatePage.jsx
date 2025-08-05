@@ -14,7 +14,7 @@ export default function CreatePage() {
   }
 
   const handleCreate = async () => {
-    const { data, error } = await supabase
+    await supabase
       .from('posts')
       .insert({
         title: post.title,
