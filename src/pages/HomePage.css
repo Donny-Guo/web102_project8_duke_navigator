@@ -1,0 +1,42 @@
+.main-page-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+  width: 70%;
+}
+
+.search-bar {
+  background-color: white;
+  color: black;
+  font-size: 1rem;
+  font-family: inherit;
+  padding: 12px;
+  border: none;
+  border-radius: 20px;
+  width: 96%;
+  margin-bottom: 30px;
+}
+
+.post-order-div {
+  width: 100%;
+  margin-bottom: 12px;
+  margin-left: 16px;
+}
+
+.post-order-button {
+  margin-left: 10px;
+}
+
+.post-card-section {
+  width: 100%;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+}
+
+.post-card-link,
+.post-card-link:hover {
+  color: inherit;
+}

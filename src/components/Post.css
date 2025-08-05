@@ -1,0 +1,25 @@
+.post-div {
+  background-color: lightblue;
+  width: 100%;
+  border-style: solid;
+  border-color: grey;
+  border-width: 1px;
+  border-radius: 10px;
+  padding: 10px 0;
+}
+
+.post-card-created-time {
+  color: rgb(85, 84, 84);
+  padding-left: 10px;
+}
+
+.post-card-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 14px 0;
+  padding-left: 10px;
+}
+
+.post-card-upvote {
+  padding-left: 10px;
+}

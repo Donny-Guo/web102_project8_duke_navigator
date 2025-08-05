@@ -5,16 +5,16 @@ export default function Header() {
   return (
     <>
       <header className='header-section'>
-        <Link className='header-left-section'>
+        <Link to="/" className='header-left-section'>
           Duke Navigator
         </Link>
 
         <div className='header-right-section'>
-          <Link className='header-link'>
+          <Link to="/" className='header-link'>
             Home
           </Link>
 
-          <Link className='header-link'>
+          <Link to="/create" className='header-link'>
             Create Post
           </Link>
         </div>
