@@ -30,7 +30,6 @@
 
 .post-card-section {
   width: 100%;
-  background-color: white;
   display: flex;
   flex-direction: column;
   row-gap: 20px;

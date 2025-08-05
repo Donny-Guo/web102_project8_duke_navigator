@@ -1,19 +1,19 @@
 import "./Post.css"
 
-export default function Post() {
+export default function Post({created_at: createdAt, title, upvote}) {
   return (
     <div className="post-div">
 
       <div className="post-card-created-time">
-        10 hours ago
+        {createdAt}
       </div>
 
       <div className="post-card-title">
-        TB Screening Order & Immunization Deadline Help?
+        {title}
       </div>
         
       <div className="post-card-upvote">
-        10 upvotes
+        {upvote} upvotes
       </div>
     </div>
   )

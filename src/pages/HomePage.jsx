@@ -2,10 +2,34 @@ import "./HomePage.css"
 import Post from "../components/Post"
 import { useState, useEffect } from 'react'
 import { Link } from "react-router-dom"
+import supabase from "../utils/client"
 
 export default function MainPage() {
   const [isFocused, setIsFocused] = useState(false)
   const [value, setValue] = useState("")
+  const [postData, setPostData] = useState([])
+
+  useEffect(() => {
+    const fetchData = async () => {
+      const { data, error } = await supabase
+        .from('posts')
+        .select()
+      setPostData(data)
+    }
+    fetchData();
+  }, [])
+
+  const postCardElements = postData.length > 0 ? (
+    postData.map((post) => (
+      <Link 
+        to={`/post/${post.id}`} 
+        className="post-card-link"
+        key={post.id}
+      >
+        <Post key={post.id} {...post} />
+      </Link>
+    ))
+  ) : null;
 
   return (
     <section className="main-page-section">
@@ -31,10 +55,7 @@ export default function MainPage() {
       </div>
 
       <div className="post-card-section">
-        <Link to="/post/1" className="post-card-link">
-          <Post />
-        </Link>
-        <Post />
+        {postCardElements}
       </div>
     </section>
   )

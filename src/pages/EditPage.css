@@ -1,0 +1,33 @@
+.edit-post-section {
+  width: 650px;
+  background-color: white;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+  align-items: center;
+  margin-top: 30px;
+  padding: 20px;
+}
+
+.post-title-input,
+.post-description-input,
+.post-image-url-input {
+  background-color: white;
+  color: black;
+  font-size: 1rem;
+  width: 100%;
+  border-style: solid;
+  border-color: grey;
+  border-width: 1px;
+  border-radius: 5px;
+}
+
+.post-description-input {
+  height: 500px;
+  font-family: inherit;
+}
+
+.update-post-button {
+  background-color: #101f61;
+}

@@ -37,7 +37,12 @@
 .post-upvote {
   display: flex;
   align-items: center;
+  justify-content: space-between;
   margin-bottom: 30px;
+}
+
+.upvote-section {
+  display: flex;
 }
 
 .upvote-button {
@@ -53,6 +58,24 @@
 }
 
 .upvote-arrow {
+  width: 14px;
+}
+
+.edit-button {
+
+}
+
+.edit-icon {
+  width: 14px;
+}
+
+.delete-button {
+  background-color: inherit;
+  padding-left: 16px;
+  padding-right: 0;
+}
+
+.delete-icon {
   width: 14px;
 }
 
