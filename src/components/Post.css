@@ -22,4 +22,11 @@
 
 .post-card-upvote {
   padding-left: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.upvote-icon {
+  width: 16px;
+  margin-right: 5px;
 }

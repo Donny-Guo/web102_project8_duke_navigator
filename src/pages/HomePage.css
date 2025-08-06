@@ -42,8 +42,14 @@
   margin-left: 16px;
 }
 
-.post-order-button {
+.post-order-by-upvote-button {
   margin-left: 10px;
+  background-color: rgb(98, 178, 227);
+}
+
+.post-order-by-newest-button {
+  margin-left: 10px;
+  background-color: rgb(31, 179, 41);
 }
 
 .post-card-section {

@@ -79,14 +79,14 @@ export default function MainPage() {
       <div className="post-order-div">
         Ordered by
         <button
-          className="post-order-button"
+          className="post-order-by-upvote-button"
           onClick={sortByUpvote}
         >
           Upvote
         </button>
 
         <button
-          className="post-order-button"
+          className="post-order-by-newest-button"
           onClick={sortByNewest}
         >
           Newest

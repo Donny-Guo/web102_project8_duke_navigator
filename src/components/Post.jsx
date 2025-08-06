@@ -2,6 +2,8 @@ import "./Post.css"
 import dayjs from "dayjs"
 import relativeTime from 'dayjs/plugin/relativeTime'
 dayjs.extend(relativeTime);
+import upvoteIcon from "/upvote-empty.png"
+import commentIcon from "/chat.png"
 
 export default function Post({created_at: createdAt, title, upvote}) {
   return (
@@ -16,8 +18,10 @@ export default function Post({created_at: createdAt, title, upvote}) {
       </div>
         
       <div className="post-card-upvote">
-        {upvote} upvotes
+        <img src={upvoteIcon} className="upvote-icon"/>
+        {upvote}
       </div>
+
     </div>
   )
 }

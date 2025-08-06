@@ -74,7 +74,7 @@ export default function EditPage() {
         className="update-post-button"
         onClick={handleCreate}
       >
-        Create Post
+        Update Post
       </button>
     </section>
   )
